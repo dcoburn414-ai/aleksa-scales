@@ -322,3 +322,10 @@ Young clipping-agency operator voice: blunt, high-volume, slightly cocky, proof-
 241. "If you're not clipping GTA streamers right now you're leaving the easiest money of the year on the table" — X — https://x.com/aleksascales/status/2123147480670044454 (2026-11-18)
 242. "Courses before the courses" — X — https://x.com/aleksascales/status/2124859757517521215 (2026-11-23)
 243. "the Balkans is the most underpriced talent pool in the world" — X — https://x.com/aleksascales/status/2125144137057853697 (2026-11-24)
+
+### From public writing (2026-12-01 incremental)
+244. "I just realised I have the guru background in my room" — X — https://x.com/aleksascales/status/2127027296729010355 (2026-11-29)
+245. "NOBODY is coming to save you" — X — https://x.com/aleksascales/status/2126022676204429789 (2026-11-26)
+246. "Just run clipping" — X — https://x.com/aleksascales/status/2127417870405746755 (2026-11-30)
+247. "If you're ever looking for a perfectly executed personal brand content operation, just study Andrew Tate's strategy back in 2022" — X — https://x.com/aleksascales/status/2127480028745404597 (2026-11-30)
+248. "I'm surprised more info guys aren't running clipping" — X — https://x.com/aleksascales/status/2125946424546169310 (2026-11-26)

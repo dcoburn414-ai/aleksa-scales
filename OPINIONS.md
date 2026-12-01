@@ -308,3 +308,10 @@ Durable public positions and frameworks. Paraphrase grounded in cited quotes in 
 - The hook decides 300 views vs 3M; says his clippers have posted 100,000+ clips and shares 30 hooks (X 2026-11-23). Also pitches clipping as a way to scale info offers whose coaches have hundreds of hours of unused content (X 2026-11-23).
 - Keeps pushing GTA VI clipping (clip streamers, one-phone multi-account setups, B2B brands should ride it); says the first hours after release are the easiest money of the year (X 2026-11-18/19).
 - Says the Balkans is the most underpriced talent pool in the world (X 2026-11-24).
+
+### From public writing (2026-12-01 incremental)
+- For a consumer brand, clipping beats Meta ads: with ads you pay for every view before you know the creative works (X 2026-11-30)
+- Clipping for B2B and for B2C are two different campaigns, and most people run them identically (X 2026-11-24)
+- GTA side hustles will slow for a while and then skyrocket again; the first 4 weeks are the biggest (X 2026-11-28)
+- Easy money: take what already works in the US and do it in your own market (X 2026-11-28)
+- Info creators like Iman Gadzhi-style operations should be running clipping (X 2026-11-26)
