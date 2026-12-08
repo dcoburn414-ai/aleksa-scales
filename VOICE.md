@@ -329,3 +329,10 @@ Young clipping-agency operator voice: blunt, high-volume, slightly cocky, proof-
 246. "Just run clipping" — X — https://x.com/aleksascales/status/2127417870405746755 (2026-11-30)
 247. "If you're ever looking for a perfectly executed personal brand content operation, just study Andrew Tate's strategy back in 2022" — X — https://x.com/aleksascales/status/2127480028745404597 (2026-11-30)
 248. "I'm surprised more info guys aren't running clipping" — X — https://x.com/aleksascales/status/2125946424546169310 (2026-11-26)
+
+### From public writing (2026-12-08 incremental)
+249. "Short form is eating the world and clipping is how brands get fed into it" — X — https://x.com/aleksascales/status/2128558133278584835 (2026-12-03)
+250. "I wish I had a secret to sell you, but it's the same principle that works for every business" / "Push a ridiculous amount of volume" — X — https://x.com/aleksascales/status/2128840997018701942 (2026-12-04)
+251. "Everyone forgets that billionaires scroll too" / "Don't sleep on short form" — X — https://x.com/aleksascales/status/2129584647206285593 (2026-12-06)
+252. "You have to be sub 100 IQ to think clipping is a scam" — X — https://x.com/aleksascales/status/2129710224512569423 (2026-12-06)
+253. "If you're posting content you NEED to be polarizing" — X — https://x.com/aleksascales/status/2129984784348729667 (2026-12-07)
